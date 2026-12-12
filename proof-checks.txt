@@ -1,0 +1,17 @@
+leaves 2 shapes 1 maximum 1
+leaves 3 shapes 1 maximum 2
+leaves 4 shapes 2 maximum 5
+leaves 5 shapes 3 maximum 14
+leaves 6 shapes 6 maximum 42
+leaves 7 shapes 11 maximum 138
+leaves 8 shapes 23 maximum 462
+leaves 9 shapes 46 maximum 1663
+leaves 10 shapes 98 maximum 6160
+leaves 11 shapes 207 maximum 23478
+leaves 12 shapes 451 maximum 95490
+leaves 13 shapes 983 maximum 379266
+leaves 14 shapes 2179 maximum 1688384
+leaves 15 shapes 4850 maximum 7369882
+Tests passed {'shapes': 8861, 'weak bounds': 70888, 'direct checks of each type': 47, 'path and block bounds': 58973, 'lower constructions': 98}
+Numerical only: c = 0.945755302159037, exp(-1-c) = 0.142879265555097
+Hook potential checked numerically. Count inequalities checked with integers.
