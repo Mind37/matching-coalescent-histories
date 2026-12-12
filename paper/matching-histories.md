@@ -372,7 +372,7 @@ A second question concerns the term of order $N/\log N$. The lower bound \eqref{
 
 # Computational materials {.unnumbered}
 
-The accompanying Python programs use integer counts. `matching_histories.py` implements the profile search and `audit_matching_histories.py` runs the comparisons through 40 leaves. `check_proof01.py` and `check_blocks.py` test the auxiliary bounds and depth calculations on small trees. The latter checks include 58,973 combinations of shape, longest path and block threshold through 15 leaves. They test the partition and the depth estimates used in Lemma \ref{lem:blocks}. Floating-point evaluations of the potential $f$ in the test suite serve only as numerical checks.
+The accompanying Python programs use integer counts. `matching_histories.py` implements the profile search and `audit_matching_histories.py` runs the comparisons through 40 leaves. `check_proof01.py` and `check_blocks.py` test the auxiliary bounds and depth calculations on small trees. The latter checks include 58,973 combinations of shape, longest path and block threshold through 15 leaves. They test the partition and the depth estimates used in Lemma \ref{lem:blocks}. Floating-point evaluations of the potential $f$ in the test suite serve only as numerical checks. The programs, their outputs and the source of this paper are archived at Zenodo, <https://doi.org/10.5281/zenodo.25130018> (the DOI resolves to the latest version), and maintained on GitHub, <https://github.com/Mind37/matching-coalescent-histories>, under the MIT license.
 
 # Acknowledgments {.unnumbered}
 

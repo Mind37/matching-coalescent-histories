@@ -1,5 +1,12 @@
 # Sharp asymptotics and stability for the maximum number of matching coalescent histories
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25130018.svg)](https://doi.org/10.5281/zenodo.25130018)
+
+Archived at Zenodo: [10.5281/zenodo.25130018](https://doi.org/10.5281/zenodo.25130018) always resolves to the latest
+version.
+- **Version 1.0.1** adds this DOI to the paper; the code is unchanged.
+- **Version 1.0.0** is [10.5281/zenodo.25130019](https://doi.org/10.5281/zenodo.25130019).
+
 A *matching coalescent history* places each merger of a gene tree on a branch of a species tree with the same
 topology: on the branch just above the corresponding split, or on an earlier ancestral branch. Rosenberg
 ([J. Comput. Biol. 14 (2007)](https://doi.org/10.1089/cmb.2006.0109)) gave the recursion for counting them, and
